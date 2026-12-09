@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Andik Aiman Hakimi bin Mohd Afis">
+  <!-- Text Formatting - Page Title -->
+  <title>Home | My Personal Website</title>
+  <!-- Images - Browser Tab Icon (Favicon) -->
+  <link rel="icon" type="image/jpeg" href="si110.jpeg">
+  <!-- Cascading Style Sheet (CSS) - External Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+  <!-- Top Navigation Bar -->
+  <header class="top-naver">
+    <!--  Link - Local Link -->
+    <a href="MainPage.html" class="brand-logo">MY PORTFOLIO</a>
+    <nav aria-label="Main Navigation">
+      <!--  List - Unordered List & 3. Link - Local Links -->
+      <ul class="nav-links">
+        <li><a href="MainPage.html">Home</a></li>
+        <li><a href="biodata.html">Biodata</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="family.html" class="active">Family</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="reflection.html">Reflection</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Multimedia Elements (Animation) &  Originality and Creativity (Design/Layout) -->
+  <main class="container animated-fade">
+    <div class="page-header">
+      <!--  Text Formatting - Heading & Color -->
+      <h1>My Beloved Family</h1>
+      <p>Family Portrait | Interactive Image Map</p>
+    </div>
+
+    <!-- 1. Family Portrait with Image Map -->
+    <section class="card">
+      <!--  Text Formatting - Subheading & Color -->
+      <h3>1. My Family Portrait</h3>
+      <p style="margin-bottom: 18px;">
+        My biggest source of strength, motivation and happiness in everything I do.
+      </p>
+
+      <p style="margin-bottom: 18px;">
+      <strong>(Tip: Click on the left, center, or right side of the photo below!)</strong>
+      </p>
+
+      <div class="family-photo-wrap">
+        <!-- Images - Variety of Images & Image Map (usemap) -->
+        <img src="Gambar-family.jpg" alt="My Family Portrait" class="family-main-img" usemap="#familymap">
+
+        <!-- Images - Image Map (<map> & <area>) & Scripting - Interactive Alert -->
+        <map name="familymap">
+          <area shape="rect" coords="0,0,240,460" href="javascript:void(0)" alt="Left Side Family" onclick="alert('My 2nd Brother❤️')">
+          <area shape="rect" coords="241,0,480,460" href="javascript:void(0)" alt="Center Family" onclick="alert('My Mom, Dad, 3rd Brother and 4th Sister 💕')">
+          <area shape="rect" coords="481,0,720,460" href="javascript:void(0)" alt="Right Side Family" onclick="alert('Myself (Lelaki Teragung) 😎')">
+        </map>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <!--  Text Formatting - Bold (strong) -->
+    <p><strong>2026 | ANDIK AIMAN | ALL RIGHTS RESERVED.</strong></p>
+    <p>Created by ANDIK AIMAN for IMD318 Individual Project.</p>
+  </footer>
+
+  <!-- Scripting - External JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>

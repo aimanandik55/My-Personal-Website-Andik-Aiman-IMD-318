@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Andik Aiman Hakimi bin Mohd Afis">
+  <!-- Text Formatting - Page Title -->
+  <title>Home | My Personal Website</title>
+  <!-- Images - Browser Tab Icon (Favicon) -->
+  <link rel="icon" type="image/jpeg" href="si110.jpeg">
+  <!-- Cascading Style Sheet (CSS) - External Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="top-naver">
+    <!--  Link - Local Link -->
+    <a href="MainPage.html" class="brand-logo">MY PORTFOLIO</a>
+    <nav aria-label="Main Navigation">
+      <!--  List - Unordered List &  Link - Local Links -->
+      <ul class="nav-links">
+        <li><a href="MainPage.html">Home</a></li>
+        <li><a href="biodata.html">Biodata</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="family.html">Family</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="reflection.html" class="active">Reflection</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<!--  Multimedia Elements (Animation) &  Originality and Creativity (Design/Layout) -->
+<main class="container animated-fade">
+    <div class="page-header">
+      <!--  Text Formatting - Heading & Color -->
+      <h1>Project Reflection</h1>
+      <p>Design Choices | Technical Breakdown | Learning References (IMD318)</p>
+    </div>
+
+    <!-- 1. Design Choices, Challenges & Lessons Learned -->
+    <section class="card">
+      <!--  Text Formatting - Subheading & Color -->
+      <h3>Behind the Build</h3>
+      <!--  Originality and Creativity - 3-Column Grid Layout -->
+      <div class="grid-3">
+        <div class="mini-card reflection-box">
+
+          <!-- Text Formatting - Color & Custom Badge Styling -->
+          <span class="badge-gold">DESIGN CHOICES</span>
+          <h4>Royal Navy and Gold Theme</h4>
+          <p>
+            I chose a dark Royal Navy Blue (<code>#0b192c</code>) background paired with Gold (<code>#d4af37</code>) accents for a bold, clean contrast that makes photos, cards and headings easy to scan across all seven pages.
+          </p>
+        </div>
+
+        <!--Challenge-->
+        <div class="mini-card reflection-box">
+          <span class="badge-gold">CHALLENGES</span>
+          <h4>Layout and Media Controls</h4>
+          <p>
+            Keeping multi-column grids responsive while linking custom audio players and a shared video modal was the toughest part. Fixing unclosed tags and media paths taught me how HTML, CSS and JS depend on each other.
+          </p>
+        </div>
+
+        <!--Lesson Learn-->
+        <div class="mini-card reflection-box">
+          <span class="badge-gold">LESSONS LEARNED</span>
+          <h4>Clean Structure and Consistency</h4>
+          <p>
+            I learned to rely on one shared external stylesheet (<code>style.css</code>) across every page, organize code with clear comments, and test every button, link and media file after making edits.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. What This Site Uses -->
+    <section class="card">
+      <h3>What This Site Uses</h3>
+      <!--  Originality and Creativity - 2-Column Grid Layout -->
+      <div class="grid-2">
+        <div class="mini-card reflection-box">
+          <span class="badge-gold">HTML</span>
+          <h4>Structure and Semantic Elements</h4>
+
+          <!--  List - Unordered List & Custom Marker (::before) -->
+          <ul class="tech-list">
+            <li>Headings, paragraphs, bold, italic, and custom gold badges</li>
+            <li>Semantic containers (<code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;footer&gt;</code>)</li>
+            <li>Local page links, navigation bar and external reference links</li>
+            <li>Ordered and unordered lists for skills and technical features</li>
+            <li>Structured tables for biodata and academic journey</li>
+            <li>Embedded HTML5 <code>&lt;audio&gt;</code> tracks and <code>&lt;video&gt;</code> players</li>
+          </ul>
+        </div>
+
+        <div class="mini-card reflection-box">
+          <span class="badge-gold">CSS and JAVASCRIPT</span>
+          <h4>Styling and Interactive Features</h4>
+          <!--  List - Unordered List & Custom Marker (::before) -->
+          <ul class="tech-list">
+            <li>One shared external stylesheet (<code>style.css</code>) for consistent branding</li>
+            <li>Responsive CSS Grid and Flexbox layouts with mobile breakpoints</li>
+            <li>Hover transitions, card borders and animated skill progress bars</li>
+            <li>Live 12-hour digital clock and formatted date in JavaScript</li>
+            <li>Custom audio controls (Play, Pause, and Reloop toggle buttons)</li>
+            <li>Interactive video pop-up modal with Escape-key and backdrop close</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Reference Links (W3Schools) -->
+    <section class="card">
+      <h3>3. Reference Links</h3>
+      <p style="margin-bottom: 18px;">
+        Primary web development documentation used while building this IMD318 project:
+      </p>
+
+      <!--  Link - External Link -->
+      <a href="https://www.w3schools.com" target="_blank" rel="noopener noreferrer" class="ref-link-card">
+        <div class="ref-icon-box">
+          <span class="ref-code-icon">&lt;/&gt;</span>
+          <small>w3schools.com</small>
+        </div>
+        <div class="ref-link-info">
+          <h4>W3Schools Online Web Tutorials</h4>
+          <p>Visit w3schools.com &rarr;</p>
+        </div>
+      </a>
+
+      <div style="margin-top: 22px;">
+        <!-- Link - Anchor Link (Back to Top) -->
+        <a href="#top" class="back-top-btn">&uarr; BACK TO TOP</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <!--  Text Formatting - Bold (strong) -->
+    <p><strong>2026 | ANDIK AIMAN | ALL RIGHTS RESERVED.</strong></p>
+    <p>Created by ANDIK AIMAN for IMD318 Individual Project.</p>
+  </footer>
+
+  <!--  Scripting - External JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>

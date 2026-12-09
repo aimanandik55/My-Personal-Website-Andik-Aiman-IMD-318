@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Andik Aiman Hakimi bin Mohd Afis">
+  <!-- Text Formatting - Page Title -->
+  <title>Home | My Personal Website</title>
+  <!-- Images - Browser Tab Icon (Favicon) -->
+  <link rel="icon" type="image/jpeg" href="si110.jpeg">
+  <!-- Cascading Style Sheet (CSS) - External Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="top-naver">
+    <!-- Link - Local Link -->
+    <a href="MainPage.html" class="brand-logo">MY PORTFOLIO</a>
+    <nav aria-label="Main Navigation">
+      <!--  List - Unordered List &  Link - Local Links -->
+      <ul class="nav-links">
+        <li><a href="MainPage.html">Home</a></li>
+        <li><a href="biodata.html">Biodata</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="family.html">Family</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="reflection.html">Reflection</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<!--  Multimedia Elements (Animation) &  Originality and Creativity (Design/Layout) -->
+<main class="container animated-fade">
+    <div class="page-header">
+      <!--  Text Formatting - Heading & Color -->
+      <h1>My Gallery</h1>
+      <p>9 Captured Memories (Click any thumbnail to view full size) | Highlight Video</p>
+    </div>
+
+    <!-- 1. 9-Photo Grid Gallery (3x3 Side-by-Side with Clickable Thumbnails) -->
+    <section class="card">
+      <!--  Text Formatting - Subheading & Color -->
+      <h3>1. Memorable Moments</h3>
+      <!--  Originality and Creativity - 3x3 Grid Layout & 2. Images - Variety of Images -->
+      <div class="gallery-grid-9" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;">
+        <div class="gallery-item" style="text-align: center;">
+          <!-- Link - Clickable Thumbnail Image & 2. Images -->
+          <a href="basses.jpg" target="_blank" title="Click to view full image">
+            <img src="basses.jpg" alt="Memory 1" class="thumbnail" style="width: 100%; height: 220px; object-fit: cover;">
+          </a>
+        </div>
+
+        <div class="gallery-item" style="text-align: center;">
+          <!-- from rubric: 3. Link - Clickable Thumbnail Image -->
+          <a href="gang-im.jpg" target="_blank" title="Click to view full image">
+            <img src="gang-im.jpg" alt="Memory 2" class="thumbnail" style="width: 100%; height: 220px; object-fit: cover;">
+          </a>
+        </div>
+
+        <div class="gallery-item" style="text-align: center;">
+          <a href="agm.jpg" target="_blank" title="Click to view full image">
+            <img src="agm.jpg" alt="Memory 3" class="thumbnail" style="width: 100%; height: 220px; object-fit: cover;">
+          </a>
+        </div>
+
+        <div class="gallery-item" style="text-align: center;">
+          <a href="pac.jpg" target="_blank" title="Click to view full image">
+            <img src="pac.jpg" alt="Memory 4" class="thumbnail" style="width: 100%; height: 220px; object-fit: cover;">
+          </a>
+        </div>
+
+        <div class="gallery-item" style="text-align: center;">
+          <a href="classmate.jpg" target="_blank" title="Click to view full image">
+            <img src="classmate.jpg" alt="Memory 5" class="thumbnail" style="width: 100%; height: 220px; object-fit: cover;">
+          </a>
+        </div>
+
+        <div class="gallery-item" style="text-align: center;">
+          <a href="intern.jpg" target="_blank" title="Click to view full image">
+            <img src="intern.jpg" alt="Memory 6" class="thumbnail" style="width: 100%; height: 220px; object-fit: cover;">
+          </a>
+        </div>
+
+        <div class="gallery-item" style="text-align: center;">
+          <a href="waterfall.jpg" target="_blank" title="Click to view full image">
+            <img src="waterfall.jpg" alt="Memory 7" class="thumbnail" style="width: 100%; height: 220px; object-fit: cover;">
+          </a>
+        </div>
+
+        <div class="gallery-item" style="text-align: center;">
+          <a href="kl-trip.jpg" target="_blank" title="Click to view full image">
+            <img src="kl-trip.jpg" alt="Memory 8" class="thumbnail" style="width: 100%; height: 220px; object-fit: cover;">
+          </a>
+        </div>
+
+        <div class="gallery-item" style="text-align: center;">
+          <a href="sem-1.jpg" target="_blank" title="Click to view full image">
+            <img src="sem-1.jpg" alt="Memory 9" class="thumbnail" style="width: 100%; height: 220px; object-fit: cover;">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Bottom Featured Video -->
+    <section class="card">
+      <!--Text Formatting - Subheading & Color -->
+      <h3>2. Featured Video</h3>
+      <p style="margin-bottom: 18px;">All of my Friends in Diploma .</p>
+      <div class="gallery-video-wrap">
+        <!-- Multimedia Elements - Video & Originality and Creativity (Artwork/Video) -->
+        <video controls playsinline class="gallery-bottom-video">
+          <source src="Video moment4.mp4" type="video/mp4">
+        </video>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <!-- . Text Formatting - Bold (strong) -->
+    <p><strong>2026 | ANDIK AIMAN | ALL RIGHTS RESERVED.</strong></p>
+    <p>Created by ANDIK AIMAN for IMD318 Individual Project.</p>
+  </footer>
+
+  <!--  Scripting - External JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>

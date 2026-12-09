@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Andik Aiman Hakimi bin Mohd Afis">
+  <!-- Text Formatting - Page Title -->
+  <title>Home | My Personal Website</title>
+  <!-- Images - Browser Tab Icon (Favicon) -->
+  <link rel="icon" type="image/jpeg" href="si110.jpeg">
+  <!-- Cascading Style Sheet (CSS) - External Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Top Navigation Bar -->
+  <header class="top-naver">
+    <!-- Link - Local Link -->
+    <a href="MainPage.html" class="brand-logo">MY PORTFOLIO</a>
+    <nav aria-label="Main Navigation">
+      <!--  List - Unordered List &  Link - Local Links -->
+      <ul class="nav-links">
+        <li><a href="MainPage.html">Home</a></li>
+        <li><a href="biodata.html" class="active">Biodata</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="family.html">Family</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="reflection.html">Reflection</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!--Top Description-->
+
+  <!--  Multimedia Elements (Animation) & Originality and Creativity (Design/Layout) -->
+  <main class="container animated-fade">
+    <div class="page-header">
+        <!-- Text Formatting - Heading & Color -->
+        <h1>My Personal Biodata</h1>
+        <p>Personal Details | Favorite Song | Dreams | Dreams Travel Destination | Life Journey</p>
+    </div>
+
+<!--Personal Info-->
+    <section class="card">
+        <h3> Personal Details</h3>
+        <!-- Tables - Creativity and Complexity of Table -->
+        <table class="gold-table">
+            <thead>
+                <tr>
+                    <!-- Tables - Colspan -->
+                    <th colspan="2">MY OFFICIAL BIODATA</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <!--TABLE NAME-->
+
+                <tr>
+                    <th>Full Name</th>
+                    <td>ANDIK AIMAN HAKIMI BIN MOHD AFIS</td>
+                </tr>
+
+                <!--TABLE DATE-->
+                <tr>
+                    <th>Date of Birth</th>
+                    <!-- from rubric: 1. Text Formatting - Superscript (sup) -->
+                    <td>12<sup>th</sup> MARCH 2006</td>
+                </tr>
+
+                <!--RELIGION table-->
+
+                <tr>
+                    <th>Religion</th>
+                    <td>ISLAM</td>
+                </tr>
+
+                <!--National table-->
+
+                <tr>
+                    <th>National </th>
+                    <td>MALAYSIAN</td>
+                </tr>
+
+                <!--Course-->
+
+                <tr>
+                    <th>Course</th>
+                    <td>SCIENCE INFORMATION (SI110)</td>
+                </tr>
+
+                <!--Personality-->
+
+                <tr>
+                    <th>Personality</th>
+                    <td>CHILL GUY, ENTHUSIASTIC AND ADAPTABLE</td>
+                </tr>
+
+                <!--motto-->
+
+                <tr>
+                    <th>Motto</th>
+                    <!-- Text Formatting - Italic (i) & Preformatted Text (pre) -->
+                    <td>
+                      <pre class="motto-box"><i>"I AM NOT PERFECT BUT I ALWAYS BE MYSELF"</i></pre>
+                    </td>
+                </tr>
+
+                <!--Institute & Course-->
+
+                <tr>
+                    <th>Institution</th>
+                    <!-- from rubric: 1. Text Formatting - Abbreviation (abbr) -->
+                    <td>UNIVERSITI TEKNOLOGI MARA (<abbr title="Universiti Teknologi MARA">UiTM</abbr>)</td>
+                </tr>
+
+            </tbody>
+        </table>
+    </section>
+
+   <!-- desc (side by side) -->
+    <section class="card">
+      <h3>MY FAVORITE SONG</h3>
+      <p style="margin-bottom: 18px;">
+        Music is really helping me to boost my energy, and when you listen carefully, every word carries a deep meaning. Listen to my favorite tracks below:
+      </p>
+
+      <div class="grid-2">
+        <!-- LEFT SONG: MALAY -->
+        <div class="mini-card" style="text-align: center;">
+          <span class="badge-gold">FAVORITE MALAY SONG</span>
+          <h4>Favorite Track - Lelaki Ini BY Anuar Zain</h4>
+
+          <!-- Images - Variety of Images -->
+          <img src="anuar-zain.jpg" alt="Lelaki Ini - Anuar Zain" class="song-cover">
+
+          <!-- Scripting - Custom Audio Controls (Play, Pause, Reloop) -->
+          <div class="audio-btn-group">
+            <button type="button" class="audio-btn" onclick="playAudio('audio-1')">&#9654; Play</button>
+            <button type="button" class="audio-btn" onclick="pauseAudio('audio-1')">&#10074;&#10074; Pause</button>
+            <button type="button" id="loop-btn-1" class="audio-btn" onclick="toggleLoop('audio-1', 'loop-btn-1')">&#8635; Reloop: OFF</button>
+          </div>
+
+          <!-- Multimedia Elements - Sound (Audio) -->
+          <audio id="audio-1" controls style="width: 100%; margin-top: 10px;">
+            <source src="lelaki ini.mp3" type="audio/mpeg">
+          </audio>
+        </div>
+
+        <!-- RIGHT SONG: ENGLISH -->
+        <div class="mini-card" style="text-align: center;">
+          <span class="badge-gold">FAVORITE ENGLISH SONG</span>
+          <h4>Favorite Track - So Far Away BY Avenged Sevenfold</h4>
+
+          <!-- Images - Variety of Images -->
+          <img src="Avenged-Sevenfold-Symbol.png" alt="So Far Away - Avenged Sevenfold" class="song-cover">
+
+          <!-- Scripting - Custom Audio Controls (Play, Pause, Reloop) -->
+          <div class="audio-btn-group">
+            <button type="button" class="audio-btn" onclick="playAudio('audio-2')">&#9654; Play</button>
+            <button type="button" class="audio-btn" onclick="pauseAudio('audio-2')">&#10074;&#10074; Pause</button>
+            <button type="button" id="loop-btn-2" class="audio-btn" onclick="toggleLoop('audio-2', 'loop-btn-2')">&#8635; Reloop: OFF</button>
+          </div>
+
+          <!--  Multimedia Elements - Sound (Audio) -->
+          <audio id="audio-2" controls style="width: 100%; margin-top: 10px;">
+            <source src="sofaraway.mp3" type="audio/mpeg">
+          </audio>
+        </div>
+      </div>
+    </section>
+
+ <!--Dream-->
+
+<section class="card">
+    <h3>My 4 Biggest Dreams</h3>
+    <!--Originality and Creativity - 4-Column Grid Layout -->
+    <div class="grid-4">
+
+        <!--1ST DREAM-->
+
+        <div class="mini-card">
+            
+            <h4>1. Able to Graduate Ontime</h4>
+            <p>Complete my UiTM studies with excellence and make my family proud on convocation day.</p>
+        </div>
+
+        <!--2nd Dream-->
+
+        <div class="mini-card">
+           
+            <h4>2. Own a succesful Life</h4>
+            <p>Achieve financial stability early to support my family and bring my parents for Umrah.</p>
+        </div>
+
+        <!--3rd Dream-->
+        
+        <div class="mini-card">
+            
+            <h4>3. Own a Dream Home</h4>
+            <p>Have a minimalist home design and with a fully furnish. </p>
+        </div>
+
+        <!--4th Dream-->
+        
+        <div class="mini-card">
+           
+            <h4>4. Own a Dream Car</h4>
+            <p>Have a GTR model and AMG model car.</p>
+        </div>
+    </div>
+</section>
+
+<!-- 4. 3 Top Destinations  -->
+    <section class="card">
+      <h3>4. Top 3 World Destinations I Want to Visit</h3>
+      <!-- Originality and Creativity - 3-Column Grid Layout -->
+      <div class="grid-3">
+
+        <!--1st destination-->
+
+        <div class="mini-card">
+         
+          <h4>1. Makkah and Madinah, Saudi Arabia</h4>
+          <p>My number one spiritual destination to perform Umrah and Hajj with my beloved family.</p>
+        </div>
+        
+        <!--2nd destination-->
+        <div class="mini-card">
+          
+          <h4>2. Tokyo and Kyoto, Japan</h4>
+          <p>To experience the blend of futuristic technology, clean city design and car culture.</p>
+        </div>
+
+        <!--3rd destination-->
+        <div class="mini-card">
+         
+          <h4>3. London, England</h4>
+          <p>Exploring the culture and nice place to visit such as BigBen</p>
+        </div>
+      </div>
+    </section>
+
+<!-- 5. Interactive Left/Right Journey of My Life -->
+    <section class="card">
+      <h3>Each Journey of My Life</h3>
+      <p style="text-align: center; color: #e2e8f0; margin-bottom: 18px;">
+        <strong>Click</strong> any picture to watch its video.
+      </p>
+
+      <div class="journey-pair">
+        <!-- Images & Scripting - Interactive Image Trigger for Video Modal -->
+        <button type="button" class="journey-pic-btn" onclick="openJourneyVideo(0)" aria-label="Play first video">
+          <img id="journey-img-1" class="journey-img" src="si110.jpeg" alt="Journey photo 1">
+        </button>
+
+        <!-- Images & 8. Scripting - Interactive Image Trigger for Video Modal -->
+        <button type="button" class="journey-pic-btn" onclick="openJourneyVideo(1)" aria-label="Play second video">
+          <img id="journey-img-2" class="journey-img" src="band.jpeg" alt="Journey photo 2">
+        </button>
+      </div>
+    </section>
+  </main>
+
+ <!--  Multimedia Elements (Video) & Scripting (Interactive Video Pop-Up Modal) -->
+  <div id="journey-video-modal" class="video-modal" onclick="closeJourneyVideo(event)" aria-hidden="true">
+    <div class="video-modal-content" onclick="event.stopPropagation()">
+      <button type="button" class="video-close-btn" onclick="closeJourneyVideo()" aria-label="Close video">&times;</button>
+      <video id="journey-video-player" controls playsinline>
+        <source id="journey-video-source" src="" type="video/mp4">
+        
+      </video>
+    </div>
+  </div>
+
+  <!-- Full-Width Footer -->
+  <footer class="site-footer">
+    <!-- from rubric: 1. Text Formatting - Bold (strong) -->
+    <p><strong>2026 | ANDIK AIMAN | ALL RIGHTS RESERVED.</strong></p>
+    <p>Created by ANDIK AIMAN for IMD318 Individual Project.</p>
+  </footer>
+
+  <!--  Scripting - External JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>

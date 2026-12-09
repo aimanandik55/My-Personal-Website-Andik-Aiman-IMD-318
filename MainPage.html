@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Andik Aiman Hakimi bin Mohd Afis">
+  <!-- Text Formatting - Page Title -->
+  <title>Home | My Personal Website</title>
+  <!-- Images - Browser Tab Icon (Favicon) -->
+  <link rel="icon" type="image/jpeg" href="si110.jpeg">
+  <!-- Cascading Style Sheet (CSS) - External Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Top Navigation Bar -->
+  <header class="top-naver">
+    <!-- Link - Local Link -->
+    <a href="MainPage.html" class="brand-logo">MY PORTFOLIO</a>
+    <nav aria-label="Main Navigation">
+      <!-- List - Unordered List & Link - Local Links -->
+      <ul class="nav-links">
+        <li><a href="MainPage.html" class="active">Home</a></li>
+        <li><a href="biodata.html">Biodata</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="family.html">Family</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="reflection.html">Reflection</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Explanation & Buttons -->
+  <main>
+    <!--  Multimedia Elements (Animation) & Originality and Creativity (Design/Layout) -->
+    <section class="cool-split animated-fade">
+      <div class="cool-text">
+        <p class="cool-subtitle">WELCOME TO MY PERSONAL WEBSITE</p>
+        <!-- Text Formatting - Heading & Color -->
+        <h1 class="cool-title">
+          HELLO, MY NAME IS <br>
+          <span>ANDIK AIMAN HAKIMI BIN MOHD AFIS</span>
+        </h1>
+        <p class="cool-tagline">UiTM Student | Chill Guy | Enthusiastic</p>
+        <p class="cool-desc">
+          Welcome to my personal website. In this website, I share my background, 
+          experiences, education, family, and precious moments throughout my journey.
+        </p>
+
+        <div class="button-group">
+          <!-- Link - Local Link -->
+          <a href="biodata.html" class="btn-primary">Explore My Profile</a>
+          <!-- Scripting - Notification (Alert Trigger) -->
+          <button type="button" class="btn-outline" onclick="showGreeting()">DO NOT CLICK !</button>
+        </div>
+      </div>
+
+      <div class="cool-image-box">
+        <div class="photo-frame">
+          <!-- Images - Variety of Images -->
+          <img src="GAMBAR.jpeg" alt="My Personal Profile Photograph">
+        </div>
+      </div>
+    </section>
+
+    <!-- Scripting - Live Digital Clock & Date -->
+    <div class="container">
+      <div class="clock-widget">
+        <div class="clock-icon">🕰️</div>
+        <div class="clock-details">
+          <div class="clock-time-row">
+            <span id="live-time">00:00:00</span>
+            <span id="live-ampm" class="ampm-badge">AM</span>
+          </div>
+          <div id="live-date" class="clock-date">Loading date...</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <!-- Text Formatting - Bold (strong) -->
+    <p><strong>2026 | ANDIK AIMAN | ALL RIGHTS RESERVED.</strong></p>
+    <p>Created by ANDIK AIMAN for IMD318 Individual Project.</p>
+  </footer>
+
+  <!-- Scripting - External JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
